@@ -1,0 +1,18 @@
+In order to begin using OBBLM there are a few things you must do first.
+
+Following this guide will help you setup OBBLM for your league and give you a feeling of how OBBLM works.
+
+# After running the ''install.php'' script, OBBLM has created a user called ''root'' with password ''root''. Login using this user.
+# Change the password of the ''root'' user in ''Coach corner'' &rarr; ''Profile''. You may optionally change the name of the root user too.
+# Create the '''<span style="color:red;">leagues and divisions</span>''' you will be using with OBBLM. This is done under the menu item ''Admin'' &rarr; ''Management: Leagues & divisions''. '''Note''' that you can add more leagues and divisions later, you just need at least one to start off with.
+# Now, OBBLM has two types of settings files you need to edit. The '''<span style="color:red;">global settings file</span>''', and the '''<span style="color:red;">local settings files</span>'''.
+##The global settings file, ''settings.php'', contains settings that apply across '''<span style="color:red;">all leagues</span>'''.
+##The local settings files, located at ''localsettings/settings_<LEAGUE ID>.php'', are '''<span style="color:red;">individual league settings</span>'''. There should exist one for each league.
+###Initially the ''localsettings/settings_1.php'' file for the league with ID = 1 is created for you. If you are running multiple leagues copy this file to other leagues IDs (e.g. ''localsettings/settings_2.php'', ''localsettings/settings_3.php'' etc.). You can find the IDs of the leagues you have created at the bottom of the page in ''Admin'' &rarr; ''Import team''.
+###Setting up these settings files should be easy since they are self-documented.
+###Note, be carefull editing the ''settings_none.php'' file - it is used by OBBLM when no league settings file for a given league exists in the ''localsettings'' directory.
+# '''<span style="color:red;">OBBLM modules</span>''' are optionally configured in the separate settings file ''settings_modules.php''. Changing module settings there should be straight forward. Note that you in this file can deactivate modules entirely. You should also note that copying entries from this file into local settings files will produce local module settings for that league.
+# Create the '''<span style="color:red;">league coaches</span>''' (users) in ''Admin'' &rarr; ''Management: User management''.
+
+
+'''Your setup is now complete.'''
