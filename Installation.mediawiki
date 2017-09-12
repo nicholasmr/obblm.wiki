@@ -1,0 +1,23 @@
+==Requirements==
+OBBLM is a '''<span style="color:red;">web application</span>'''. This means you need a webserver to run the application.
+
+If you wish to install OBBLM '''<span style="color:red;">locally</span>''' on your computer you'll need to install PHP, MySQL and Apache - try to google ''"install php mysql and apache"'' for that.
+
+If you wish to have your league accessible '''<span style="color:red;">online</span>''' you'll need a webhost with PHP, MySQL and Apache.
+
+'''Please note that'''
+* You need at least PHP 5.2 
+* You need at least MySQL 5
+* You MySQL database user must have the privileges '''CREATE PROCEDURE''' and '''CREATE FUNCTION''' ''or'' '''CREATE ROUTINE''' (contains both CREATE PROCEDURE and CREATE FUNCTION).<br>There is no exception to this (see [[Link]] why). If your webhost does not support this try contacting them - some web hosts are willing to help you work around this problem by running this install/upgrade script for you. If not, you will have to find another web host allowing the privilege(s).
+
+==To install OBBLM follow these steps==
+
+# Fetch the latest version of OBBLM from http://nicholasmr.dk/index.php?sec=obblm
+# Un-zip the archive to the desired location on your webserver. There are no requirements for the directory name!
+# Run the install script ''install.php'' from your browser '''<span style="color:red;">and follow all instructions</span>'''.<br>E.g. ''www.myobblmsite.dk/obblm/install.php'' if your site is named ''www.myobblmsite.dk'' and you installed OBBLM into the directory ''obblm''.
+# Delete the ''install.php'' file from your OBBLM directory.
+
+
+'''Your done!''' 
+
+Continue to the [[Setup|setup]] and optionally [[Customization|customization]] afterwards.
