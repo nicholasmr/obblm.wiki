@@ -1,0 +1,14 @@
+=Dev notes=
+Abbreviations used in program code and MySQL:
+<pre>
+cid:    Coach ID
+rid:    Race ID
+tid:    Team ID
+pid:    Player ID
+sid:    Star ID
+
+lid:    League ID
+did:    Division ID
+trid:   Tournament ID
+mid:    Match ID
+</pre>
