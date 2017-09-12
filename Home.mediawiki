@@ -1,6 +1,7 @@
-Note that the content of this wiki assumes an OBBLM version greater than 0.9
 
-Download OBBLM here http://code.google.com/p/obblm/downloads/list
+Welcome to the official OBBLM documentation wiki.
+
+Note that the content of this wiki assumes an OBBLM version greater than 0.9
 
 *[[Installation]]
 *[[Setup]]
