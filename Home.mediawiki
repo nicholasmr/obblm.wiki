@@ -10,4 +10,3 @@ Download OBBLM here http://code.google.com/p/obblm/downloads/list
 *[[OBBLM code]]
 *[[OBBLM modules]]
 *[http://code.google.com/p/obblm/issues/list Bug reports, suggestions and questions]
-*[[Getting the latest revision]]
