@@ -1,5 +1,4 @@
 __NOTOC__
-=OBBLM documentation wiki=
 
 Note that the content of this wiki assumes an OBBLM version greater than 0.9
 
