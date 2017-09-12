@@ -1,0 +1,16 @@
+__NOTOC__
+=OBBLM documentation wiki=
+
+Note that the content of this wiki assumes an OBBLM version greater than 0.9
+
+Download OBBLM here http://code.google.com/p/obblm/downloads/list
+
+*[[Installation]]
+*[[Setup]]
+*[[User guide]]
+*[[Customization]]
+*[[Upgrade]]
+*[[OBBLM code]]
+*[[OBBLM modules]]
+*[http://code.google.com/p/obblm/issues/list Bug reports, suggestions and questions]
+*[[Getting the latest revision]]
